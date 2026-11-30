@@ -2959,3 +2959,81 @@ Fecha,ID modelo,Marca,Modelo,Versión,Precio lista,Bono marca,Bono financiamient
 2026-11-27,JEEP-WRANGLER,Jeep,Wrangler,Sport 2.0T AT8 4x4,57990000,5200000,0,52790000,https://www.jeepcotizador.com/modelos/wrangler/cotiza.html
 2026-11-27,JEEP-WRANGLER,Jeep,Wrangler,Sahara 2.0T AT8 4x4,61990000,5200000,0,56790000,https://www.jeepcotizador.com/modelos/wrangler/cotiza.html
 2026-11-27,JEEP-WRANGLER,Jeep,Wrangler,Rubicon 2.0T AT8 4x4,65990000,5200000,0,60790000,https://www.jeepcotizador.com/modelos/wrangler/cotiza.html
+2026-11-30,JETOUR-X50,Jetour,X50,1.5L MT LUX,11490000,1700000,1000000,8790000,https://jetourchile.cl/w/x50
+2026-11-30,JETOUR-X50,Jetour,X50,1.5T 6DCT TURBO LUX,14490000,1500000,1000000,11990000,https://jetourchile.cl/w/x50
+2026-11-30,JETOUR-X70,Jetour,X70,1.5L 6MT TURBO FL,15990000,2500000,1000000,12490000,https://jetourchile.cl/w/x70
+2026-11-30,JETOUR-X70,Jetour,X70,1.5L 6DCT TURBO FL,17990000,3000000,1000000,13990000,https://jetourchile.cl/w/x70
+2026-11-30,JETOUR-DASHING,Jetour,Dashing,6MT 1.5T Special Edition FL,14990000,2500000,1000000,11490000,https://jetourchile.cl/w/dashing
+2026-11-30,JETOUR-DASHING,Jetour,Dashing,6MT 1.5L Turbo Lux FL,16490000,2000000,1000000,13490000,https://jetourchile.cl/w/dashing
+2026-11-30,JETOUR-DASHING,Jetour,Dashing,6DCT 1.5T Special Edition FL,16990000,3000000,1000000,12990000,https://jetourchile.cl/w/dashing
+2026-11-30,JETOUR-DASHING,Jetour,Dashing,6DCT 1.5T Lux,18490000,1000000,1000000,16490000,https://jetourchile.cl/w/dashing
+2026-11-30,JETOUR-DASHING,Jetour,Dashing,7DCT 1.6T Limited,20990000,2500000,1000000,17490000,https://jetourchile.cl/w/dashing
+2026-11-30,JETOUR-T1,Jetour,T1,1.5T 7DCT Lux,21990000,2700000,1300000,17990000,https://jetourchile.cl/w/t1
+2026-11-30,JETOUR-T1,Jetour,T1,2.0T 8AT Limited,25990000,2700000,1300000,21990000,https://jetourchile.cl/w/t1
+2026-11-30,JETOUR-T1-PHEV,Jetour,T1 PHEV,1.5T PHEV LIMITED,30990000,0,1000000,29990000,https://jetourchile.cl/w/t1-phev
+2026-11-30,JETOUR-T2-PHEV,Jetour,T2 PHEV,1.5T PHEV LIMITED,36490000,1000000,1000000,34490000,https://jetourchile.cl/w/t2-phev
+2026-11-30,SOUEAST-S06,Soueast,S06,1.5T 6DCT LUX,16990000,1500000,1000000,14490000,https://soueastchile.cl/s06
+2026-11-30,SOUEAST-S06,Soueast,S06,1.6T 7DCT LUX,17990000,2000000,1000000,14990000,https://soueastchile.cl/s06
+2026-11-30,SOUEAST-S06,Soueast,S06,1.6T 7DCT LIMITED,19490000,1500000,1000000,16990000,https://soueastchile.cl/s06
+2026-11-30,SOUEAST-S06-PHEV,Soueast,S06 PHEV,LUX,23990000,2000000,2000000,19990000,https://soueastchile.cl/s06-phev
+2026-11-30,SOUEAST-S06-PHEV,Soueast,S06 PHEV,LIMITED,25990000,1500000,2000000,22490000,https://soueastchile.cl/s06-phev
+2026-11-30,SOUEAST-S07,Soueast,S07,1.5T 6DCT,16990000,0,1000000,15990000,https://soueastchile.cl/s07
+2026-11-30,SOUEAST-S07,Soueast,S07,1.6T 7DCT,18490000,500000,1000000,16990000,https://soueastchile.cl/s07
+2026-11-30,SOUEAST-S08-PHEV,Soueast,S08 PHEV,LIMITED,28990000,2000000,2000000,24990000,https://soueastchile.cl/s08-phev
+2026-11-30,KAIYI-KYX7,Kaiyi,KYX7,1.6T 7DCT STD,19990000,2000000,1500000,16490000,https://kaiyi.cl/modelos/kyx7
+2026-11-30,KAIYI-KYX7,Kaiyi,KYX7,1.6T 7DCT LUX,20990000,1200000,1500000,18290000,https://kaiyi.cl/modelos/kyx7
+2026-11-30,KAIYI-KYX7,Kaiyi,KYX7,2.0T 7DCT LUX,22990000,1500000,1500000,19990000,https://kaiyi.cl/modelos/kyx7
+2026-11-30,FORD-TERRITORY,Ford,Territory,Trend 1.5 4x2,21290000,0,3300000,17990000,https://www.ford.cl/suvs-crossovers/territory/
+2026-11-30,FORD-TERRITORY,Ford,Territory,Titanium 1.5L 4x2,25690000,0,4700000,20990000,https://www.ford.cl/suvs-crossovers/territory/
+2026-11-30,FORD-TERRITORY-HEV,Ford,Territory Híbrida,Titanium Híbrida,30590000,0,4600000,25990000,https://www.ford.cl/suvs-crossovers/territory/
+2026-11-30,FORD-TERRITORY-HEV,Ford,Territory Híbrida,Platinum Híbrida,32190000,0,4600000,27590000,https://www.ford.cl/suvs-crossovers/territory/
+2026-11-30,LEAPMOTOR-C10-REEV,Leapmotor,C10 REEV,REEV Design Ultra Híbrido AT,30990000,5000000,0,25990000,https://www.leapmotorchile.cl/modelos/c10/cotiza.html
+2026-11-30,LEAPMOTOR-C10-BEV,Leapmotor,C10 BEV,BEV Design Eléctrico AT,29490000,2500000,0,26990000,https://www.leapmotorchile.cl/modelos/c10/cotiza.html#electrico
+2026-11-30,LEAPMOTOR-B10,Leapmotor,B10,BEV Life Eléctrico AT,24990000,5000000,0,19990000,https://www.leapmotorchile.cl/modelos/b10/cotiza.html#bev-life-electrico-bev-at
+2026-11-30,PEUGEOT-2008-HYBRID,Peugeot,2008 Hybrid,MCA Style Hybrid 136HP AT,23190000,5300000,0,17890000,https://cotizador.peugeot.cl/modelos/2008/cotiza.html
+2026-11-30,PEUGEOT-2008-HYBRID,Peugeot,2008 Hybrid,MCA Allure Hybrid 136HP AT,25290000,5400000,0,19890000,https://cotizador.peugeot.cl/modelos/2008/cotiza.html
+2026-11-30,PEUGEOT-2008-HYBRID,Peugeot,2008 Hybrid,MCA GT Hybrid 136HP AT,28590000,5700000,0,22890000,https://cotizador.peugeot.cl/modelos/2008/cotiza.html
+2026-11-30,PEUGEOT-2008-ELECTRIC,Peugeot,2008 Electric,MCA GT Electric,29590000,4000000,0,25590000,https://cotizador.peugeot.cl/modelos/2008/cotiza.html#mca-gt-electric
+2026-11-30,JEEP-AVENGER,Jeep,Avenger,Altitude 1.2T H DDCT6 FWD,24990000,5400000,0,19590000,https://www.jeepcotizador.com/modelos/avenger/cotiza.html
+2026-11-30,JEEP-AVENGER,Jeep,Avenger,Summit 1.2T H DDT6 FWD,27490000,5400000,0,22090000,https://www.jeepcotizador.com/modelos/avenger/cotiza.html
+2026-11-30,JEEP-AVENGER-BEV,Jeep,Avenger BEV,Summit BEV,31590000,5600000,0,25990000,https://www.jeepcotizador.com/modelos/avenger/cotiza.html#summit-bev
+2026-11-30,KAIYI-KYX3,Kaiyi,KYX3,1.5T MT STD,12990000,2000000,1000000,9990000,https://kaiyi.cl/modelos/kyx3
+2026-11-30,KAIYI-KYX3,Kaiyi,KYX3,1.5L MT STYLE,10990000,0,1000000,9990000,https://kaiyi.cl/modelos/kyx3
+2026-11-30,KAIYI-KYX3,Kaiyi,KYX3,1.5T MT LUX,11990000,500000,1000000,10490000,https://kaiyi.cl/modelos/kyx3
+2026-11-30,KAIYI-KYX3,Kaiyi,KYX3,1.5T CVT LUX,12990000,500000,1000000,11490000,https://kaiyi.cl/modelos/kyx3
+2026-11-30,KAIYI-KYX3-PRO,Kaiyi,KYX3 Pro,1.5T CVT,14990000,0,1000000,13990000,https://kaiyi.cl/modelos/kyx3-pro
+2026-11-30,JETOUR-T2,Jetour,T2,2.0T GDI AWD 7DCT LIMITED,30990000,1700000,1300000,27990000,https://jetourchile.cl/w/t2
+2026-11-30,JETOUR-X70-PLUS,Jetour,X70 Plus,1.5T 6DCT FL,19490000,2000000,1000000,16490000,https://jetourchile.cl/w/x70-plus
+2026-11-30,JETOUR-X70-PLUS,Jetour,X70 Plus,1.6L GDI 7DCT LUX FL,20990000,2000000,1000000,17990000,https://jetourchile.cl/w/x70-plus
+2026-11-30,SOUEAST-S09,Soueast,S09,2.0T 7DCT,24990000,1500000,1500000,21990000,https://soueastchile.cl/s09
+2026-11-30,FORD-BRONCO-SPORT,Ford,Bronco Sport,Big Bend,31990000,0,3400000,28590000,https://www.ford.cl/suvs/bronco-sport/
+2026-11-30,FORD-BRONCO-SPORT,Ford,Bronco Sport,Outer Banks,34690000,0,3300000,31390000,https://www.ford.cl/suvs/bronco-sport/
+2026-11-30,FORD-BRONCO-SPORT,Ford,Bronco Sport,Badlands,37790000,0,3300000,34490000,https://www.ford.cl/suvs/bronco-sport/
+2026-11-30,FORD-BRONCO,Ford,Bronco,Badlands,62390000,0,2400000,59990000,https://www.ford.cl/suvs/bronco/
+2026-11-30,FORD-EXPLORER,Ford,Explorer,Active RWD,39490000,0,1500000,37990000,https://www.ford.cl/suvs/explorer/
+2026-11-30,FORD-EXPLORER,Ford,Explorer,Active AWD,47390000,0,4500000,42890000,https://www.ford.cl/suvs/explorer/
+2026-11-30,FORD-EXPLORER,Ford,Explorer,Platinum AWD,51190000,0,1500000,49690000,https://www.ford.cl/suvs/explorer/
+2026-11-30,FORD-EXPLORER,Ford,Explorer,ST,60990000,0,1500000,59490000,https://www.ford.cl/suvs/explorer/
+2026-11-30,FORD-EXPEDITION,Ford,Expedition,Platinum,74690000,0,2000000,72690000,https://www.ford.cl/suvs/expedition/
+2026-11-30,PEUGEOT-3008,Peugeot,3008,Premiere Gasolina 180hp AT,30790000,5000000,0,25790000,https://cotizador.peugeot.cl/modelos/3008/cotiza.html
+2026-11-30,PEUGEOT-3008,Peugeot,3008,Allure Hybrid 136hp AT,30790000,5000000,0,25790000,https://cotizador.peugeot.cl/modelos/3008/cotiza.html
+2026-11-30,PEUGEOT-3008,Peugeot,3008,Premiere Hybrid 136hp AT,31790000,5000000,0,26790000,https://cotizador.peugeot.cl/modelos/3008/cotiza.html
+2026-11-30,PEUGEOT-3008,Peugeot,3008,GT Gasolina 180hp AT,36290000,5500000,0,30790000,https://cotizador.peugeot.cl/modelos/3008/cotiza.html
+2026-11-30,PEUGEOT-3008,Peugeot,3008,GT Hybrid 136hp AT,37290000,6500000,0,30790000,https://cotizador.peugeot.cl/modelos/3008/cotiza.html
+2026-11-30,PEUGEOT-5008,Peugeot,5008,Allure Hybrid 136hp AT,33290000,6000000,0,27290000,https://cotizador.peugeot.cl/modelos/5008/cotiza.html
+2026-11-30,PEUGEOT-5008,Peugeot,5008,GT Hybrid 136hp AT,39790000,7000000,0,32790000,https://cotizador.peugeot.cl/modelos/5008/cotiza.html
+2026-11-30,JEEP-COMPASS,Jeep,Compass,SPORT 1.3T AT6 FWD,25990000,3000000,0,22990000,https://www.jeepcotizador.com/modelos/compass/cotiza.html
+2026-11-30,JEEP-COMPASS,Jeep,Compass,LONGITUDE 1.3T AT6 FWD,27990000,3000000,0,24990000,https://www.jeepcotizador.com/modelos/compass/cotiza.html
+2026-11-30,JEEP-COMPASS,Jeep,Compass,LIMITED 1.3T AT6 FWD,30990000,3000000,0,27990000,https://www.jeepcotizador.com/modelos/compass/cotiza.html
+2026-11-30,JEEP-COMPASS,Jeep,Compass,BLACKHAWK 2.0T AT9 4X4,38490000,2500000,0,35990000,https://www.jeepcotizador.com/modelos/compass/cotiza.html
+2026-11-30,JEEP-RENEGADE,Jeep,Renegade,Altitude 1.3T AT6 FWD,25390000,2000000,0,23390000,https://www.jeepcotizador.com/modelos/renegade/cotiza.html
+2026-11-30,JEEP-RENEGADE,Jeep,Renegade,Sahara 1.3T AT6 FWD,27390000,2000000,0,25390000,https://www.jeepcotizador.com/modelos/renegade/cotiza.html
+2026-11-30,JEEP-COMMANDER,Jeep,Commander,Limited Gasolina 175CV AT,36290000,3500000,0,32790000,https://www.jeepcotizador.com/modelos/commander/cotiza.html
+2026-11-30,JEEP-COMMANDER,Jeep,Commander,Overland Gasolina 175CV AT,38290000,3500000,0,34790000,https://www.jeepcotizador.com/modelos/commander/cotiza.html
+2026-11-30,JEEP-COMMANDER,Jeep,Commander,Blackhawk Gasolina 272CV AT,43290000,3500000,0,39790000,https://www.jeepcotizador.com/modelos/commander/cotiza.html
+2026-11-30,JEEP-GRAND-CHEROKEE,Jeep,Grand Cherokee,MCA Altitude 2.0T AT8 4x4,56990000,3000000,0,53990000,https://www.jeepcotizador.com/modelos/grand-cherokee/cotiza.html
+2026-11-30,JEEP-GRAND-CHEROKEE,Jeep,Grand Cherokee,MCA Limited 2.0T AT8 4X4,59990000,3000000,0,56990000,https://www.jeepcotizador.com/modelos/grand-cherokee/cotiza.html
+2026-11-30,JEEP-GRAND-CHEROKEE,Jeep,Grand Cherokee,L MCA Limited 2.0T AT8 4X4,62990000,3000000,0,59990000,https://www.jeepcotizador.com/modelos/grand-cherokee/cotiza.html
+2026-11-30,JEEP-WRANGLER,Jeep,Wrangler,Sport 2.0T AT8 4x4,57990000,5200000,0,52790000,https://www.jeepcotizador.com/modelos/wrangler/cotiza.html
+2026-11-30,JEEP-WRANGLER,Jeep,Wrangler,Sahara 2.0T AT8 4x4,61990000,5200000,0,56790000,https://www.jeepcotizador.com/modelos/wrangler/cotiza.html
+2026-11-30,JEEP-WRANGLER,Jeep,Wrangler,Rubicon 2.0T AT8 4x4,65990000,5200000,0,60790000,https://www.jeepcotizador.com/modelos/wrangler/cotiza.html
