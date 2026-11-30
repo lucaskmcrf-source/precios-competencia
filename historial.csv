@@ -3050,10 +3050,6 @@ Fecha,ID modelo,Marca,Modelo,Versión,Precio lista,Bono marca,Bono financiamient
 2026-11-30,DONGFENG-VIGO,Dongfeng,Vigo,EV 45.0KWH SR FULL,20990000,,,19490000,https://www.pompeyo.cl/producto/vigo/
 2026-11-30,DONGFENG-VIGO,Dongfeng,Vigo,EV 51.9KWH LR ELITE,,,,21490000,https://www.pompeyo.cl/producto/vigo/
 2026-11-30,VOLVO-EX30,Volvo,EX30,E40 CORE,35900000,0,6000000,29900000,https://www.volvohomestore.cl/cl/cars/ex30
-2026-11-30,OMODA-C5,OMODA,C5,URBAN 1.5 L,13990000,0,1500000,12490000,https://www.omodajaecoo.cl/modelos/omoda-c5-2/
-2026-11-30,OMODA-C5,OMODA,C5,COMFORT 1.5T,15990000,0,2300000,13690000,https://www.omodajaecoo.cl/modelos/omoda-c5-2/
-2026-11-30,OMODA-C5,OMODA,C5,LUXURY 1.5T,17990000,0,2000000,15990000,https://www.omodajaecoo.cl/modelos/omoda-c5-2/
-2026-11-30,OMODA-C5,OMODA,C5,PRESTIGE 1.6TGDI,19490000,0,2500000,16990000,https://www.omodajaecoo.cl/modelos/omoda-c5-2/
 2026-11-30,MG-ZS,MG,ZS,1.5L MT STD,15890000,3500000,3000000,9390000,https://www.mgmotor.cl/model/NEW-MG-ZS/2025
 2026-11-30,MG-ZS,MG,ZS,1.5L CVT STD,16490000,3500000,3000000,9990000,https://www.mgmotor.cl/model/NEW-MG-ZS/2025
 2026-11-30,MG-ZS,MG,ZS,1.5L MT COM,16890000,3500000,3000000,10390000,https://www.mgmotor.cl/model/NEW-MG-ZS/2025
@@ -3404,3 +3400,7 @@ Fecha,ID modelo,Marca,Modelo,Versión,Precio lista,Bono marca,Bono financiamient
 2026-11-30,CHEVROLET-TAHOE,Chevrolet,Tahoe,5.3L Z71 AT 4WD T,77690000,0,2700000,74990000,https://www.coseche.com/marcas/chevrolet/nuevo/chevrolet-tahoe
 2026-11-30,CHEVROLET-SUBURBAN,Chevrolet,Suburban,5.3L Z71 AT 4WD T,81690000,0,2700000,78990000,https://www.coseche.com/marcas/chevrolet/nuevo/chevrolet-suburban
 2026-11-30,CHEVROLET-EQUINOX-EV,Chevrolet,Equinox EV,EV eAWD LTZ S,42190000,0,2200000,39990000,https://www.coseche.com/marcas/chevrolet/nuevo/chevrolet-equinox
+2026-11-30,OMODA-C5,OMODA,C5,URBAN 1.5 L,13990000,0,1500000,12490000,https://www.omodajaecoo.cl/modelos/omoda-c5-2/
+2026-11-30,OMODA-C5,OMODA,C5,COMFORT 1.5T,15990000,0,2300000,13690000,https://www.omodajaecoo.cl/modelos/omoda-c5-2/
+2026-11-30,OMODA-C5,OMODA,C5,LUXURY 1.5T,17990000,0,2000000,15990000,https://www.omodajaecoo.cl/modelos/omoda-c5-2/
+2026-11-30,OMODA-C5,OMODA,C5,PRESTIGE 1.6TGDI,19490000,0,2500000,16990000,https://www.omodajaecoo.cl/modelos/omoda-c5-2/
