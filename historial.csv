@@ -4752,3 +4752,19 @@ Fecha,ID modelo,Marca,Modelo,Versión,Precio lista,Bono marca,Bono financiamient
 2026-12-03,JEEP-WRANGLER,Jeep,Wrangler,Sahara 2.0T AT8 4x4,61990000,4900000,0,57290000,https://www.jeepcotizador.com/modelos/wrangler/cotiza.html
 2026-12-03,JEEP-WRANGLER,Jeep,Wrangler,Rubicon 2.0T AT8 4x4,65990000,4900000,0,61290000,https://www.jeepcotizador.com/modelos/wrangler/cotiza.html
 2026-12-03,LEAPMOTOR-B10-REEV,Leapmotor,B10 REEV,REEV Design Ultra Híbrido AT,25990000,5000000,0,20990000,https://www.leapmotorchile.cl/modelos/b10/cotiza.html#reev-design-ultra-hibrido-at
+2026-12-03,DONGFENG-VIGO,Dongfeng,Vigo,EV 45.0KWH SR FULL,,,,18990000,https://dongfengindumotora.cl/modelos/electricos/vigo-electrico.html
+2026-12-03,DONGFENG-VIGO,Dongfeng,Vigo,EV 51.9KWH LR ELITE,,,,20990000,https://dongfengindumotora.cl/modelos/electricos/vigo-electrico.html
+2026-12-03,HAVAL-JOLION,Haval,Jolion,4X2 ACTIVE MT,17890000,4000000,1300000,12590000,https://www.gwm.cl/vehiculo/haval/jolion/
+2026-12-03,HAVAL-JOLION,Haval,Jolion,4X2 ELITE MT,18790000,3600000,1300000,13890000,https://www.gwm.cl/vehiculo/haval/jolion/
+2026-12-03,HAVAL-JOLION,Haval,Jolion,4X2 ELITE AT,19790000,3600000,1300000,14890000,https://www.gwm.cl/vehiculo/haval/jolion/
+2026-12-03,HAVAL-JOLION,Haval,Jolion,4X2 DELUXE AT,21090000,3600000,1300000,16190000,https://www.gwm.cl/vehiculo/haval/jolion/
+2026-12-03,HAVAL-JOLION-HEV,Haval,Jolion HEV,2WD ELITE AT HÍBRIDO,24290000,3100000,1200000,19990000,https://www.gwm.cl/vehiculo/haval/jolion-hibrido/
+2026-12-03,HAVAL-JOLION-HEV,Haval,Jolion HEV,2WD DELUXE AT HÍBRIDO,26790000,3900000,1200000,21690000,https://www.gwm.cl/vehiculo/haval/jolion-hibrido/
+2026-12-03,HAVAL-H7-MAX,Haval,H7 Max,HÍBRIDA 4WD DELUXE,30690000,2000000,1200000,27490000,https://www.gwm.cl/vehiculo/haval/nuevo-h7-max-hibrida-y-phev/
+2026-12-03,HAVAL-H7-MAX,Haval,H7 Max,HÍBRIDA ENCHUFABLE 4WD DELUXE,34190000,2000000,1200000,30990000,https://www.gwm.cl/vehiculo/haval/nuevo-h7-max-hibrida-y-phev/
+2026-12-03,HAVAL-JOLION-MAX,Haval,Jolion Max,ELITE 2WD AT,21190000,4200000,1000000,16190000,https://www.gwm.cl/vehiculo/haval/nuevo-jolion-max/
+2026-12-03,HAVAL-JOLION-MAX,Haval,Jolion Max,HIGH POWER ELITE 2WD AT,22190000,4200000,1000000,17190000,https://www.gwm.cl/vehiculo/haval/nuevo-jolion-max/
+2026-12-03,HAVAL-JOLION-MAX,Haval,Jolion Max,HIGH POWER DELUXE 2WD,23190000,3900000,1000000,18290000,https://www.gwm.cl/vehiculo/haval/nuevo-jolion-max/
+2026-12-03,DONGFENG-NEW-SX6,Dongfeng,New SX6,NEW SX6 1.6,11990000,0,600000,11390000,https://cidef.cl/modelo/new-sx6/
+2026-12-03,DONGFENG-T5-L,Dongfeng,T5 L,T5 L MT 1.5T,14990000,2000000,600000,12390000,https://cidef.cl/modelo/t5-l/
+2026-12-03,DONGFENG-T5-L,Dongfeng,T5 L,T5 L MT 1.8T,15690000,0,900000,14790000,https://cidef.cl/modelo/t5-l/
