@@ -151,6 +151,7 @@ Los de las 7 marcas que lee Chrome se leen igual que los demás de su marca:
 - Peugeot 3008 y 5008, Jeep Compass, Renegade, Commander, Grand Cherokee, Wrangler (cotizadores Stellantis): igual que 2008/Avenger: lista "Otras versiones" (ul dentro del label), clic en cada li y leer "PRECIO PROMOCIONAL $F PRECIO DE LISTA $L BONO $B".
 
 ## REGLA DE FUENTE (04-12-2026, pedido de Lucas)
-- Siempre se toman los precios de la PÁGINA DE LA MARCA, nunca de un concesionario. Únicas excepciones: Lynk & Co (cartoni.cl), BYD (astararetail.cl) y Chevrolet (coseche.com).
-- Dongfeng L7 PHEV y Dongfeng Vigo: dongfengindumotora.cl (la marca publica solo "A partir de"; en el L7 hay un bloque oculto con otros precios: usar el bloque visible "Versiones y precios"). El programa no los lee: se revisan en Chrome cada día.
+- Siempre se toman los precios de la PÁGINA DE LA MARCA, nunca de un concesionario. Únicas excepciones: Lynk & Co (cartoni.cl), BYD (astararetail.cl), Chevrolet (coseche.com) y Dongfeng Vigo (pompeyo.cl).
+- Dongfeng Vigo: https://www.pompeyo.cl/producto/vigo/ (decisión de Lucas 04-12-2026: muestra precio lista y "Desde", y el "Desde" calza con el cotizador de la marca). Elegir cada versión en el selector "Versión" para ver su precio lista; bono marca = lista − Desde. No usar la página de modelos de dongfengindumotora.cl (el 04-12 mostraba el LR ELITE en $20.990.000, distinto del cotizador de la marca y de Pompeyo, $21.990.000).
+- Dongfeng L7 PHEV: dongfengindumotora.cl (la marca publica solo "A partir de"; en el L7 hay un bloque oculto con otros precios: usar el bloque visible "Versiones y precios"). El programa no los lee: se revisan en Chrome cada día.
 - Chevrolet: se sigue leyendo en coseche.com (decisión de Lucas 04-12-2026), aunque chevrolet.cl publique otros precios.
