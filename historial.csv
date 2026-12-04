@@ -4875,8 +4875,6 @@ Fecha,ID modelo,Marca,Modelo,Versión,Precio lista,Bono marca,Bono financiamient
 2026-12-04,MAZDA-CX-30,Mazda,CX-30,ENTRY 2.0 2WD AT 7G,22990000,1000000,1000000,20990000,https://www.mazda.cl/vehiculo/mazda-cx-30/
 2026-12-04,MAZDA-CX-30,Mazda,CX-30,CORE 2.0 2WD 6MT 7G,23390000,1100000,1000000,21290000,https://www.mazda.cl/vehiculo/mazda-cx-30/
 2026-12-04,MAZDA-CX-30,Mazda,CX-30,CORE 2.0 2WD 6AT 7G,24090000,1400000,1000000,21690000,https://www.mazda.cl/vehiculo/mazda-cx-30/
-2026-12-04,DONGFENG-L7-PHEV,Dongfeng,L7 PHEV,1.5T PHEV,23990000,,,19990000,https://www.pompeyo.cl/producto/l7/
-2026-12-04,DONGFENG-L7-PHEV,Dongfeng,L7 PHEV,1.5T PHEV ELITE,,,,22990000,https://www.pompeyo.cl/producto/l7/
 2026-12-04,VOLVO-EX30,Volvo,EX30,E40 CORE,35900000,0,6000000,29900000,https://www.volvohomestore.cl/cl/cars/ex30
 2026-12-04,MG-ZS,MG,ZS,1.5L MT STD,15890000,3500000,3000000,9390000,https://www.mgmotor.cl/model/NEW-MG-ZS/2025
 2026-12-04,MG-ZS,MG,ZS,1.5L CVT STD,16490000,3500000,3000000,9990000,https://www.mgmotor.cl/model/NEW-MG-ZS/2025
@@ -5230,3 +5228,5 @@ Fecha,ID modelo,Marca,Modelo,Versión,Precio lista,Bono marca,Bono financiamient
 2026-12-04,MG-ZS-EV,MG,ZS EV,DLX 72KWh,33990000,6000000,1000000,26990000,https://www.mgmotor.cl/model/MG-ZS-EV
 2026-12-04,TOYOTA-BZ4X,Toyota,bZ4X,BEV 4X2,45990000,2000000,0,43990000,https://toyota.cl/terminos-y-condiciones-comerciales-por-modelo/
 2026-12-04,TOYOTA-BZ4X,Toyota,bZ4X,BEV AWD,49990000,2000000,0,47990000,https://toyota.cl/terminos-y-condiciones-comerciales-por-modelo/
+2026-12-04,DONGFENG-L7-PHEV,Dongfeng,L7 PHEV,1.5T PHEV,23990000,,,21990000,https://dongfengindumotora.cl/modelos/hibridos/dongfeng-l7.html
+2026-12-04,DONGFENG-L7-PHEV,Dongfeng,L7 PHEV,1.5T PHEV ELITE,,,,24990000,https://dongfengindumotora.cl/modelos/hibridos/dongfeng-l7.html

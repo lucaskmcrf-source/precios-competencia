@@ -149,3 +149,8 @@ Los de las 7 marcas que lee Chrome se leen igual que los demás de su marca:
 - Kaiyi KYX3 y KYX3 Pro (kaiyi.cl/modelos/kyx3, /kyx3-pro): bloques "Precio lista $L [Bono marca − $X] Bono financiamiento − $Y Precio final $F" en el orden de las versiones; el nombre de cada versión aparece como "TRANSMISIÓN MECÁNICA|AUTOMÁTICA <versión> Motor" (algunas versiones no traen bono marca = 0).
 - Ford Bronco Sport, Bronco, Explorer, Expedition (ford.cl/suvs/<modelo>/): texto (TreeWalker) "<versión> Desde: $L 1 Financiamiento Desde: $F" (la versión es el nombre de la tarjeta: Big Bend, Outer Banks, Badlands, Active RWD, Active AWD, Platinum AWD, ST, Platinum). Bono marca 0, bono fin = L − F.
 - Peugeot 3008 y 5008, Jeep Compass, Renegade, Commander, Grand Cherokee, Wrangler (cotizadores Stellantis): igual que 2008/Avenger: lista "Otras versiones" (ul dentro del label), clic en cada li y leer "PRECIO PROMOCIONAL $F PRECIO DE LISTA $L BONO $B".
+
+## REGLA DE FUENTE (04-12-2026, pedido de Lucas)
+- Siempre se toman los precios de la PÁGINA DE LA MARCA, nunca de un concesionario. Únicas excepciones: Lynk & Co (cartoni.cl) y BYD (astararetail.cl).
+- Dongfeng L7 PHEV y Dongfeng Vigo: dongfengindumotora.cl (la marca publica solo "A partir de"; en el L7 hay un bloque oculto con otros precios: usar el bloque visible "Versiones y precios"). El programa no los lee: se revisan en Chrome cada día.
+- Chevrolet: hoy sale de coseche.com (concesionario Grupo Americar). La marca (chevrolet.cl) publica en sus términos "Precio de lista $L ... Precio con financiamiento Chevrolet Servicios Financieros $F" por versión, con otras versiones y precios. Pendiente decidir con Lucas el cambio.
