@@ -151,6 +151,6 @@ Los de las 7 marcas que lee Chrome se leen igual que los demás de su marca:
 - Peugeot 3008 y 5008, Jeep Compass, Renegade, Commander, Grand Cherokee, Wrangler (cotizadores Stellantis): igual que 2008/Avenger: lista "Otras versiones" (ul dentro del label), clic en cada li y leer "PRECIO PROMOCIONAL $F PRECIO DE LISTA $L BONO $B".
 
 ## REGLA DE FUENTE (04-12-2026, pedido de Lucas)
-- Siempre se toman los precios de la PÁGINA DE LA MARCA, nunca de un concesionario. Únicas excepciones: Lynk & Co (cartoni.cl) y BYD (astararetail.cl).
+- Siempre se toman los precios de la PÁGINA DE LA MARCA, nunca de un concesionario. Únicas excepciones: Lynk & Co (cartoni.cl), BYD (astararetail.cl) y Chevrolet (coseche.com).
 - Dongfeng L7 PHEV y Dongfeng Vigo: dongfengindumotora.cl (la marca publica solo "A partir de"; en el L7 hay un bloque oculto con otros precios: usar el bloque visible "Versiones y precios"). El programa no los lee: se revisan en Chrome cada día.
-- Chevrolet: hoy sale de coseche.com (concesionario Grupo Americar). La marca (chevrolet.cl) publica en sus términos "Precio de lista $L ... Precio con financiamiento Chevrolet Servicios Financieros $F" por versión, con otras versiones y precios. Pendiente decidir con Lucas el cambio.
+- Chevrolet: se sigue leyendo en coseche.com (decisión de Lucas 04-12-2026), aunque chevrolet.cl publique otros precios.
