@@ -155,3 +155,23 @@ Los de las 7 marcas que lee Chrome se leen igual que los demás de su marca:
 - Dongfeng Vigo: https://www.pompeyo.cl/producto/vigo/ (decisión de Lucas 04-12-2026: muestra precio lista y "Desde", y el "Desde" calza con el cotizador de la marca). Elegir cada versión en el selector "Versión" para ver su precio lista; bono marca = lista − Desde. No usar la página de modelos de dongfengindumotora.cl (el 04-12 mostraba el LR ELITE en $20.990.000, distinto del cotizador de la marca y de Pompeyo, $21.990.000).
 - Dongfeng L7 PHEV: dongfengindumotora.cl (la marca publica solo "A partir de"; en el L7 hay un bloque oculto con otros precios: usar el bloque visible "Versiones y precios"). El programa no los lee: se revisan en Chrome cada día.
 - Chevrolet: se sigue leyendo en coseche.com (decisión de Lucas 04-12-2026), aunque chevrolet.cl publique otros precios.
+
+## DIAGNÓSTICO DE CONECTIVIDAD POR MARCA (TI, Mario Miranda, corrido el 04-12-2026 en la máquina de la nube WIN-7N2RI4B7ILI; recibido el 10-12-2026)
+Métodos probados: A = pedido simple (sin navegador) · B = Chromium sin ventana (lo que usa hoy revision_precios.py) · C = Chrome real con ventana · D = archivo de datos (API) que carga la página.
+
+| Marca | A simple | B Chromium sin ventana | C Chrome con ventana | D datos |
+|---|---|---|---|---|
+| Jetour (8) | 403 Access Denied | 403 Access Denied | **8/8 OK** | no hay |
+| Soueast (5) | 403 | 403 | **5/5 OK** | no hay |
+| Kaiyi (3) | 403 | 403 | **3/3 OK** | API apimaz.grupokaufmann.com responde 401 (pide clave) |
+| Ford (5) | 403 | 403 | Territory OK; las otras 4 sin resultado (el Chrome se cerró: TargetClosedError) | no hay |
+| Peugeot (3) | 200 pero sin precios | 403 Request Blocked | sin resultado (Chrome cerrado) | no hay |
+| Jeep (6) | 200 pero sin precios | 403 Request Blocked | sin resultado (Chrome cerrado) | no hay |
+| Leapmotor (2) | 200 pero sin precios | 200 pero sin precios ("No hay promoción válida") | sin resultado (Chrome cerrado) | no hay |
+
+Conclusiones:
+- Jetour, Soueast y Kaiyi SÍ se pueden leer desde la nube con Chrome real con ventana (Playwright channel="chrome", headless=False). El bloqueo es solo contra Chromium sin ventana y pedidos simples.
+- Ford: la única página que alcanzó a probarse con Chrome con ventana (Territory) funcionó; las demás quedaron sin probar porque el navegador se cerró (la prueba se cortó entre las 17:37 y las 11:09 del día siguiente). Hay que repetir C para Ford, Peugeot, Jeep y Leapmotor.
+- Peugeot, Jeep y Leapmotor son cotizadores: muestran el precio de UNA versión a la vez y hay que pinchar cada versión (lista "Otras versiones"). Una prueba que solo busca los precios en el texto de la página va a dar pocos aciertos aunque el sitio no bloquee; el lector tiene que pinchar cada versión y esperar a que cargue (ver "CÓMO SE LEYÓ CADA MARCA CON CHROME").
+- Chrome con ventana necesita una sesión de escritorio abierta en la máquina (si la tarea corre sin usuario conectado, la ventana no se dibuja y puede fallar).
+- Mientras el programa no use Chrome con ventana, estas 7 marcas se siguen revisando con Claude in Chrome (funciona para las 7).
