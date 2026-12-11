@@ -8134,5 +8134,29 @@ Fecha,ID modelo,Marca,Modelo,Versión,Precio lista,Bono marca,Bono financiamient
 2026-12-11,MITSUBISHI-OUTLANDER-SPORT,Mitsubishi,Outlander Sport,GL,21490000,,,17990000,https://mitsubishi-motors.cl/modelos/outlander-sport/
 2026-12-11,MITSUBISHI-OUTLANDER-SPORT,Mitsubishi,Outlander Sport,GLX,23490000,,,20990000,https://mitsubishi-motors.cl/modelos/outlander-sport/
 2026-12-11,MITSUBISHI-OUTLANDER-SPORT,Mitsubishi,Outlander Sport,GLS (Nuevo),24990000,,,21990000,https://mitsubishi-motors.cl/modelos/outlander-sport/
-2026-12-11,DONGFENG-VIGO,Dongfeng,Vigo,EV 45.0KWH SR FULL,20990000,,,18990000,https://www.pompeyo.cl/producto/vigo/
-2026-12-11,DONGFENG-VIGO,Dongfeng,Vigo,EV 51.9KWH LR ELITE,,,,21990000,https://www.pompeyo.cl/producto/vigo/
+2026-12-11,DONGFENG-VIGO,Dongfeng,Vigo,EV 45.0KWH SR FULL,20990000,2000000,,18990000,https://www.pompeyo.cl/producto/vigo/
+2026-12-11,DONGFENG-VIGO,Dongfeng,Vigo,EV 51.9KWH LR ELITE,22990000,1000000,,21990000,https://www.pompeyo.cl/producto/vigo/
+2026-12-11,SOUEAST-S09,Soueast,S09,2.0T 7DCT,26990000,0,1500000,25490000,https://soueastchile.cl/s09
+2026-12-11,FORD-BRONCO-SPORT,Ford,Bronco Sport,Big Bend,32790000,0,3400000,29390000,https://www.ford.cl/suvs/bronco-sport/
+2026-12-11,FORD-BRONCO-SPORT,Ford,Bronco Sport,Outer Banks,35590000,0,3300000,32290000,https://www.ford.cl/suvs/bronco-sport/
+2026-12-11,FORD-BRONCO-SPORT,Ford,Bronco Sport,Badlands,38590000,0,3300000,35290000,https://www.ford.cl/suvs/bronco-sport/
+2026-12-11,FORD-BRONCO,Ford,Bronco,Badlands,62390000,0,2400000,59990000,https://www.ford.cl/suvs/bronco/
+2026-12-11,FORD-EXPLORER,Ford,Explorer,Active RWD,39490000,0,1500000,37990000,https://www.ford.cl/suvs/explorer/
+2026-12-11,FORD-EXPLORER,Ford,Explorer,Active AWD,47390000,0,4500000,42890000,https://www.ford.cl/suvs/explorer/
+2026-12-11,FORD-EXPLORER,Ford,Explorer,Platinum AWD,51190000,0,1500000,49690000,https://www.ford.cl/suvs/explorer/
+2026-12-11,FORD-EXPLORER,Ford,Explorer,ST,60990000,0,1500000,59490000,https://www.ford.cl/suvs/explorer/
+2026-12-11,FORD-EXPEDITION,Ford,Expedition,Platinum,74690000,0,2000000,72690000,https://www.ford.cl/suvs/expedition/
+2026-12-11,DFSK-600-PHEV,DFSK,600 PHEV,ELITE,24990000,3000000,3000000,18990000,https://www.dfsk.cl/pasajeros/vehiculo/600-phev/
+2026-12-11,DFSK-600-PHEV,DFSK,600 PHEV,ELITE PRO,28990000,3000000,4000000,21990000,https://www.dfsk.cl/pasajeros/vehiculo/600-phev/
+2026-12-11,DFSK-SUV-500,DFSK,SUV 500,1.5L Comfort,13590000,1500000,2400000,9690000,https://www.dfsk.cl/pasajeros/vehiculo/suv-500/
+2026-12-11,DFSK-SUV-500,DFSK,SUV 500,1.5L Luxury,14090000,800000,2500000,10790000,https://www.dfsk.cl/pasajeros/vehiculo/suv-500/
+2026-12-11,DFSK-SUV-500,DFSK,SUV 500,1.5L Luxury CVT SK,14690000,800000,2500000,11390000,https://www.dfsk.cl/pasajeros/vehiculo/suv-500/
+2026-12-11,DONGFENG-NEW-SX6,Dongfeng,New SX6,NEW SX6 1.6,11990000,0,600000,11390000,https://cidef.cl/modelo/new-sx6/
+2026-12-11,MG-ZS-EV,MG,ZS EV,DLX 72KWh,33990000,6000000,1000000,26990000,https://www.mgmotor.cl/model/MG-ZS-EV
+2026-12-11,TOYOTA-BZ4X,Toyota,bZ4X,BEV 4X2,45990000,2000000,0,43990000,https://toyota.cl/terminos-y-condiciones-comerciales-por-modelo/
+2026-12-11,TOYOTA-BZ4X,Toyota,bZ4X,BEV AWD,49990000,2000000,0,47990000,https://toyota.cl/terminos-y-condiciones-comerciales-por-modelo/
+2026-12-11,DONGFENG-L7-PHEV,Dongfeng,L7 PHEV,1.5T PHEV,23990000,,,21990000,https://dongfengindumotora.cl/modelos/hibridos/dongfeng-l7.html
+2026-12-11,DONGFENG-L7-PHEV,Dongfeng,L7 PHEV,1.5T PHEV ELITE,,,,24990000,https://dongfengindumotora.cl/modelos/hibridos/dongfeng-l7.html
+2026-12-11,MG-S5-EV,MG,S5 EV,49kW COM,25490000,2000000,3000000,20490000,https://www.mgmotor.cl/model/MGS5-EV
+2026-12-11,MG-S5-EV,MG,S5 EV,49kW LUX,26490000,2000000,3000000,21490000,https://www.mgmotor.cl/model/MGS5-EV
+2026-12-11,MG-S5-EV,MG,S5 EV,62kW LUX,28490000,2000000,3000000,23490000,https://www.mgmotor.cl/model/MGS5-EV
