@@ -9162,9 +9162,9 @@ Fecha,ID modelo,Marca,Modelo,Versión,Precio lista,Bono marca,Bono financiamient
 2026-12-16,JEEP-WRANGLER,Jeep,Wrangler,Sahara 2.0T AT8 4x4,61990000,4900000,0,57290000,https://www.jeepcotizador.com/modelos/wrangler/cotiza.html
 2026-12-16,JEEP-WRANGLER,Jeep,Wrangler,Rubicon 2.0T AT8 4x4,65990000,4900000,0,61290000,https://www.jeepcotizador.com/modelos/wrangler/cotiza.html
 2026-12-16,LEAPMOTOR-B10,Leapmotor,B10,BEV Life Eléctrico AT,24990000,5000000,0,19990000,https://www.leapmotorchile.cl/modelos/b10/cotiza.html#bev-life-electrico-bev-at
-2026-12-16,LEAPMOTOR-B10-REEV,Leapmotor,B10 REEV,REEV Design Ultra Híbrido AT,24990000,5000000,0,19990000,https://www.leapmotorchile.cl/modelos/b10/cotiza.html#reev-design-ultra-hibrido-at
+2026-12-16,LEAPMOTOR-B10-REEV,Leapmotor,B10 REEV,REEV Design Ultra Híbrido AT,25990000,5000000,0,20990000,https://www.leapmotorchile.cl/modelos/b10/cotiza.html#reev-design-ultra-hibrido-at
 2026-12-16,LEAPMOTOR-C10-BEV,Leapmotor,C10 BEV,BEV Design Eléctrico AT,29490000,2500000,0,26990000,https://www.leapmotorchile.cl/modelos/c10/cotiza.html#electrico
-2026-12-16,LEAPMOTOR-C10-REEV,Leapmotor,C10 REEV,REEV Design Ultra Híbrido AT,29490000,2500000,0,26990000,https://www.leapmotorchile.cl/modelos/c10/cotiza.html
+2026-12-16,LEAPMOTOR-C10-REEV,Leapmotor,C10 REEV,REEV Design Ultra Híbrido AT,30990000,5000000,0,25990000,https://www.leapmotorchile.cl/modelos/c10/cotiza.html
 2026-12-16,GAC-GS8,GAC,GS8,2.0 AT 2WD,26890000,0,3900000,22990000,https://www.gacautos.cl/cotizar/?modelo=gac-gs8
 2026-12-16,GAC-GS8,GAC,GS8,GX 2.0 AT 4WD,34090000,0,4100000,29990000,https://www.gacautos.cl/cotizar/?modelo=gac-gs8
 2026-12-16,LYNKCO-06,Lynk & Co,06,PLUS,20990000,1999999,2000000,16990000,https://www.cartoni.cl/nuevo/lynk-co/06
@@ -9524,8 +9524,8 @@ Fecha,ID modelo,Marca,Modelo,Versión,Precio lista,Bono marca,Bono financiamient
 2026-12-16,MITSUBISHI-OUTLANDER-SPORT,Mitsubishi,Outlander Sport,GL,21490000,,,17990000,https://mitsubishi-motors.cl/modelos/outlander-sport/
 2026-12-16,MITSUBISHI-OUTLANDER-SPORT,Mitsubishi,Outlander Sport,GLX,23490000,,,20990000,https://mitsubishi-motors.cl/modelos/outlander-sport/
 2026-12-16,MITSUBISHI-OUTLANDER-SPORT,Mitsubishi,Outlander Sport,GLS (Nuevo),24990000,,,21990000,https://mitsubishi-motors.cl/modelos/outlander-sport/
-2026-12-16,DONGFENG-VIGO,Dongfeng,Vigo,EV 45.0KWH SR FULL,20990000,,,18990000,https://www.pompeyo.cl/producto/vigo/
-2026-12-16,DONGFENG-VIGO,Dongfeng,Vigo,EV 51.9KWH LR ELITE,,,,21990000,https://www.pompeyo.cl/producto/vigo/
+2026-12-16,DONGFENG-VIGO,Dongfeng,Vigo,EV 45.0KWH SR FULL,20990000,2000000,,18990000,https://www.pompeyo.cl/producto/vigo/
+2026-12-16,DONGFENG-VIGO,Dongfeng,Vigo,EV 51.9KWH LR ELITE,22990000,1000000,,21990000,https://www.pompeyo.cl/producto/vigo/
 2026-12-16,EXEED-VX,EXEED,VX,2.0T AT UNLIMITED AWD,39990000,0,2500000,37990000,https://exeedbornformore.cl/modelos/exeed-vx-fl/
 2026-12-16,VW-TIGUAN,Volkswagen,Tiguan,1.4 TSI AT Comfort (EU6b),36490000,1000000,1000000,34490000,https://www.volkswagen.cl/tiguan/tiguan-1
 2026-12-16,VW-TIGUAN,Volkswagen,Tiguan,1.4 TSI AT R-Line (EU6b),39490000,1000000,1000000,37490000,https://www.volkswagen.cl/tiguan/tiguan-1
